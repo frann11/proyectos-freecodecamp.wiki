@@ -1,7 +1,7 @@
 Welcome to the proyectos-freecodecamp wiki!
 
-Algoritmos de Java y estructura de datos: 
-(https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/=
+Algoritmos de Java y estructura de datos: <br>
+(https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
 * Javascript basico
 * ES6
 * Regular Expressions
